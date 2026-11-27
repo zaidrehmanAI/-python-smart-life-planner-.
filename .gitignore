@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+reports/*.pdf
+data/trips.json
+data/budgets.json
+data/reports.json
